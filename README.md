@@ -1,5 +1,9 @@
 # Token Radar — radar-2
 
+[![make.fun](https://make.fun/badge/token-radar-01.svg)](https://make.fun/bounty/token-radar-01)
+[![make.fun rank](https://make.fun/badge/token-radar-01/anggiajeng001/token-radar-01/rank.svg)](https://make.fun/bounty/token-radar-01)
+[![make.fun reward](https://make.fun/badge/token-radar-01/anggiajeng001/token-radar-01/reward.svg)](https://make.fun/bounty/token-radar-01)
+
 A token launch radar: 175 pre-token protocols from the sealed DefiLlama
 snapshot (2026-11-14), ranked by implied value.
 
